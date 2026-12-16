@@ -134,118 +134,118 @@ tables = {
     "worn_items": worn_items,
 }
 printTables = {
-    "after_party": "After the Party",
-    "animals": "Animals",
-    "appear": "Appearance",
-    "arial": "Arial creature",
-    "asset": "NPC Asset",
-    "basic_colors": "Basic colors for potions",
-    "book_sub": "Book Subject",
-    "build_rooms": "building Rooms",
-    "character_background": "Character Background",
-    "character_items": "Starting Items",
-    "city_acts": "City Activities",
-    "city_events": "City Events",
-    "city_themes": "City Themes",
-    "civilized_job": "Civilized Job",
-    "clothing": "Clothing Style",
-    "district_themes": "District Themes",
-    "divine_domains": "Divine Domains",
-    "double_colors": "Exotic colors for potions",
-    "dun_acts": "Dungeon Activities",
-    "dun_enter": "Dun Entrance",
-    "dun_forms": "Dungeon Forms",
-    "dun_hazards": "Dungeon Hazards",
-    "dun_layout": "Dungeon Layout",
-    "dun_rewards": "Dungeon Rewards",
-    "dun_room_details": "Dungeon Room Details",
-    "dun_rooms": "Dungeon rooms",
-    "dun_ruins": "Dungeon ruinations",
-    "dun_tricks": "Dungeon tricks",
-    "edible_plants": "Edible Plants",
-    "eth_efc": "Ethereal_Effect",
-    "eth_ele": "Ethereal_Element",
-    "eth_form": "Ethereal_Form",
-    "faction_goals": "Faction Goals",
-    "faction_traits": "Faction Traits",
-    "factions": "Factions",
-    "hobbies": "Hobbies",
-    "inn_adj": "Inn Adjectives",
-    "inn_nouns": "Inn Nouns",
-    "inn_quirks": "inn Quirks",
-    "insanities": "Insanities",
-    "jobs": "Jobs",
-    "land": "Land Creatures",
-    "liability": "Liability",
-    "life_goal": "Life Goal",
-    "lootType": "Loot",
-    "low_class_build": "Lower Class Building",
-    "magic_ingredients": "Magic Ingredients",
-    "magic_words": "Magic Words",
-    "mannerism": "Mannerism",
-    "materials": "Materials",
-    "methods": "Methods",
-    "misc_items": "Miscellaneous Items",
-    "misfortune": "Misfortunes",
-    "mission_targets": "Mission Targets",
-    "missions": "Missions",
-    "mob_ability": "Monster Ability",
-    "mob_feat": "Monster Feature",
-    "mob_person": "Monster Personality",
-    "mob_tactics": "Monster Tactics",
-    "mob_trait": "Monster Traits",
-    "mob_type": "Monster Type",
-    "mob_weak": "Monster Weakness",
-    "mutations": "Mutations",
-    "name_big": "Big list of names",
-    "name_female_big": "Big list of female names",
-    "name_female_full": "Full list of female names (includes archaic & gothic)",
-    "name_female_mr": "Maze Rats Female Names",
-    "name_full": "Full list of names (includes archaic & gothic)",
-    "name_male_big": "Big list of male names",
-    "name_male_full": "Full list of males names (includes archaic & gothic)",
-    "name_male_mr": "Maze Rats Male Names",
-    "name_mr": "Maze Rats names",
-    "omens": "Omens",
-    "ordinary_materials": "Ordinary Materials",
-    "personality": "Personality",
-    "phy_efc": "Physical Effects",
-    "phy_ele": "Physical Elements",
-    "phy_form": "Physical Forms",
-    "phys": "Physical Details",
-    "poisonous_plants": "Poisonous Plants",
-    "potion_color": "Potion colors (all)",
-    "potions": "Potion Ingredients",
-    "relationships": "Relationships",
-    "reputation": "Reputations",
-    "sea": "Sea Creatures",
-    "secondary_colors": "Secondary colors for potions",
-    "secret": "NPC Secret",
-    "special_colors": "Modified colors for potions",
-    "surname_all": "Full list of Surnames",
-    "surname_lower_mr": "Lower Class Surnames",
-    "surname_other": "Additional Surnames",
-    "surname_upper_mr": "Upper Class Surnames",
-    "tactical_building": "Tactical Building Feature",
-    "tactical_street": "Tactical Street Feature",
-    "tool_items": "Tool Items",
-    "trap_effects": "Trap Effects",
-    "trap_triggers": "Trap Triggers",
-    "treasure_items": "Treasure Items",
-    "treasure_traits": "Treasure Traits",
-    "underworld_job": "Underworld [npc] Job",
-    "up_class_build": "Upper Class Building",
-    "valuable_materials": "Valuable Materials",
-    "weapon_items": "Weapon Items",
-    "wild_acts": "Wilderness Activities",
-    "wild_discoveries": "Wilderness Discoveries",
-    "wild_hazards": "Wilderness Hazards",
-    "wild_landmarks": "Wilderness Landmarks",
-    "wild_region_traits": "Wilderness Region Traits",
-    "wild_regions": "Wilderness Regions",
-    "wild_structures": "Wilderness Structures",
-    "wilderness_job": "Wilderness Jobs",
-    "worn_items": "Worn Items",
+    "after_party": "MR-After the Party",
+    "animals": "MR-Animals",
+    "appear": "MR-Appearance",
+    "arial": "MR-Arial creature",
+    "asset": "MR-NPC Asset",
+    "basic_colors": "MR-Basic colors for potions",
+    "book_sub": "MR-Book Subject",
+    "build_rooms": "MR-building Rooms",
+    "character_background": "MR-Character Background",
+    "character_items": "MR-Starting Items",
+    "city_acts": "MR-City Activities",
+    "city_events": "MR-City Events",
+    "city_themes": "MR-City Themes",
+    "civilized_job": "MR-Civilized Job",
+    "clothing": "MR-Clothing Style",
+    "district_themes": "MR-District Themes",
+    "divine_domains": "MR-Divine Domains",
+    "double_colors": "MR-Exotic colors for potions",
+    "dun_acts": "MR-Dungeon Activities",
+    "dun_enter": "MR-Dun Entrance",
+    "dun_forms": "MR-Dungeon Forms",
+    "dun_hazards": "MR-Dungeon Hazards",
+    "dun_layout": "MR-Dungeon Layout",
+    "dun_rewards": "MR-Dungeon Rewards",
+    "dun_room_details": "MR-Dungeon Room Details",
+    "dun_rooms": "MR-Dungeon rooms",
+    "dun_ruins": "MR-Dungeon ruinations",
+    "dun_tricks": "MR-Dungeon tricks",
+    "edible_plants": "MR-Edible Plants",
+    "eth_efc": "MR-Ethereal_Effect",
+    "eth_ele": "MR-Ethereal_Element",
+    "eth_form": "MR-Ethereal_Form",
+    "faction_goals": "MR-Faction Goals",
+    "faction_traits": "MR-Faction Traits",
+    "factions": "MR-Factions",
+    "hobbies": "MR-Hobbies",
+    "inn_adj": "MR-Inn Adjectives",
+    "inn_nouns": "MR-Inn Nouns",
+    "inn_quirks": "MR-inn Quirks",
+    "insanities": "MR-Insanities",
+    "jobs": "MR-Jobs",
+    "land": "MR-Land Creatures",
+    "liability": "MR-Liability",
+    "life_goal": "MR-Life Goal",
+    "lootType": "MR-Loot",
+    "low_class_build": "MR-Lower Class Building",
+    "magic_ingredients": "MR-Magic Ingredients",
+    "magic_words": "MR-Magic Words",
+    "mannerism": "MR-Mannerism",
+    "materials": "MR-Materials",
+    "methods": "MR-Methods",
+    "misc_items": "MR-Miscellaneous Items",
+    "misfortune": "MR-Misfortunes",
+    "mission_targets": "MR-Mission Targets",
+    "missions": "MR-Missions",
+    "mob_ability": "MR-Monster Ability",
+    "mob_feat": "MR-Monster Feature",
+    "mob_person": "MR-Monster Personality",
+    "mob_tactics": "MR-Monster Tactics",
+    "mob_trait": "MR-Monster Traits",
+    "mob_type": "MR-Monster Type",
+    "mob_weak": "MR-Monster Weakness",
+    "mutations": "MR-Mutations",
+    "name_big": "MR-Big list of names",
+    "name_female_big": "MR-Big list of female names",
+    "name_female_full": "MR-Full list of female names (includes archaic & gothic)",
+    "name_female_mr": "MR-Maze Rats Female Names",
+    "name_full": "MR-Full list of names (includes archaic & gothic)",
+    "name_male_big": "MR-Big list of male names",
+    "name_male_full": "MR-Full list of males names (includes archaic & gothic)",
+    "name_male_mr": "MR-Maze Rats Male Names",
+    "name_mr": "MR-Maze Rats names",
+    "omens": "MR-Omens",
+    "ordinary_materials": "MR-Ordinary Materials",
+    "personality": "MR-Personality",
+    "phy_efc": "MR-Physical Effects",
+    "phy_ele": "MR-Physical Elements",
+    "phy_form": "MR-Physical Forms",
+    "phys": "MR-Physical Details",
+    "poisonous_plants": "MR-Poisonous Plants",
+    "potion_color": "MR-Potion colors (all)",
+    "potions": "MR-Potion Ingredients",
+    "relationships": "MR-Relationships",
+    "reputation": "MR-Reputations",
+    "sea": "MR-Sea Creatures",
+    "secondary_colors": "MR-Secondary colors for potions",
+    "secret": "MR-NPC Secret",
+    "special_colors": "MR-Modified colors for potions",
+    "surname_all": "MR-Full list of Surnames",
+    "surname_lower_mr": "MR-Lower Class Surnames",
+    "surname_other": "MR-Additional Surnames",
+    "surname_upper_mr": "MR-Upper Class Surnames",
+    "tactical_building": "MR-Tactical Building Feature",
+    "tactical_street": "MR-Tactical Street Feature",
+    "tool_items": "MR-Tool Items",
+    "trap_effects": "MR-Trap Effects",
+    "trap_triggers": "MR-Trap Triggers",
+    "treasure_items": "MR-Treasure Items",
+    "treasure_traits": "MR-Treasure Traits",
+    "underworld_job": "MR-Underworld [npc] Job",
+    "up_class_build": "MR-Upper Class Building",
+    "valuable_materials": "MR-Valuable Materials",
+    "weapon_items": "MR-Weapon Items",
+    "wild_acts": "MR-Wilderness Activities",
+    "wild_discoveries": "MR-Wilderness Discoveries",
+    "wild_hazards": "MR-Wilderness Hazards",
+    "wild_landmarks": "MR-Wilderness Landmarks",
+    "wild_region_traits": "MR-Wilderness Region Traits",
+    "wild_regions": "MR-Wilderness Regions",
+    "wild_structures": "MR-Wilderness Structures",
+    "wilderness_job": "MR-Wilderness Jobs",
+    "worn_items": "MR-Worn Items",
 }
 
 # create the maze rats pages formulas from mr_pages
@@ -313,17 +313,17 @@ mob_form_feats_txt = [
 mob_Formula = Formula(
     [magic_formula] + [mob_type] + mob_form_feats,
     magic_formula.labels + ["Monster type"] + [printTables[idx] for idx in mob_form_feats_txt],
-    "Monster"
+    "MR-Monster"
 )
 mob_Double_Formula = Formula(
     [magic_formula] + [mob_type]*2 + mob_form_feats,
     magic_formula.labels + ["Monster type"]*2 + [printTables[idx] for idx in mob_form_feats_txt],
-    "Monster, Double"
+    "MR-Monster, Double"
 )
 mob_Triple_Formula = Formula(
     [magic_formula] + [mob_type]*3 + mob_form_feats,
     magic_formula.labels + ["Monster type"]*3 + [printTables[idx] for idx in mob_form_feats_txt],
-    "Monster, Triple"
+    "MR-Monster, Triple"
 )
 
 tri_names = Formula(
@@ -334,7 +334,7 @@ tri_names = Formula(
 tri_names_mr = Formula(
     [name_male_mr, name_female_mr, surname_all],
     ["Male Name", "Female Name", "Surname"],
-    "Maze Rats Names M,F,S"
+    "MR-Names M,F,S"
 )
 tri_names_full = Formula(
     [name_male_full, name_female_full, surname_all],
@@ -342,23 +342,23 @@ tri_names_full = Formula(
     "Archaic Names M,F,S"
 )
 names_big = Formula([name_big, surname_all], ["Name", "Surname"], "Names M|F,S")
-names_mr = Formula([name_mr, surname_all], ["Name", "Surname"], "Maze Rats Names M|F,S")
+names_mr = Formula([name_mr, surname_all], ["Name", "Surname"], "MR-Names M|F,S")
 names_full = Formula([name_full, surname_all], ["Name", "Surname"], "Archaic Names M|F,S")
 
 npc_formula = Formula(
     names_big.formula + npc_formula_part,
     names_big.labels + npc_labels_part,
-    "NPC: Many names",
+    "MR-NPC: Many names",
 )
 npc_formula_mr = Formula(
     names_mr.formula + npc_formula_part,
     names_mr.labels + npc_labels_part,
-    "NPC: Maze Rat names",
+    "MR-NPC: Maze Rat names",
 )
 npc_formula_full = Formula(
     names_full.formula + npc_formula_part,
     names_full.labels + npc_labels_part,
-    "NPC: Archaic names",
+    "MR-NPC: Archaic names",
 )
 
 wild_formula = Formula([
@@ -379,7 +379,7 @@ wild_formula = Formula([
         "Wilderness Activity",
         "Wilderness Hazard",
     ],
-    "Wilderness",
+    "MR-Wilderness",
 )
 
 dun_macro_formula = Formula(
@@ -399,7 +399,7 @@ dun_macro_formula = Formula(
         "Dungeon Activity",
         "Dungeon Rewards",
     ],
-    "Dungeon design",
+    "MR-Dungeon design",
 )
 dun_micro_formula = Formula(
     [
@@ -418,7 +418,7 @@ dun_micro_formula = Formula(
         "Dungeon Hazard",
         "Dungeon Reward",
     ],
-    "Dungeon room",
+    "MR-Dungeon room",
 )
 trap_formula = Formula(
     [
@@ -429,7 +429,7 @@ trap_formula = Formula(
         "Trap Effect",
         "Trap Trigger",
     ],
-    "Trap",
+    "MR-Trap",
 )
 city_district_theme_formula = Formula(
     [
@@ -440,7 +440,7 @@ city_district_theme_formula = Formula(
         "City Theme",
         "District Theme",
     ],
-    "City & District Theme"
+    "MR-City & District Theme"
 )
 city_detail_formula = Formula(
     [
@@ -459,7 +459,7 @@ city_detail_formula = Formula(
         "Tactical Street",
         "Tactical Building",
     ],
-    "Building & details"
+    "MR-Building & details"
 )
 inn_formula = Formula(
     [
@@ -472,7 +472,7 @@ inn_formula = Formula(
         "Inn Nouns",
         "Inn Quirks",
     ],
-    "Inns"
+    "MR-Inns"
 )
 faction_formula = Formula(
     [
@@ -485,7 +485,7 @@ faction_formula = Formula(
         "Faction Trait",
         "Faction Goal"
     ],
-    "Factions",
+    "MR-Factions",
 )
 
 formulas = [

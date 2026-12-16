@@ -546,7 +546,7 @@ magic_formula = MetaFormula([
         [eth_efc, eth_ele]
     ],
     ["Word A", "Word B"],
-    "Magic Spell"
+    "MR-Magic Spell"
 )
 
 effects = phy_efc + eth_efc
@@ -3429,9 +3429,9 @@ wild_acts.append(dun_acts)
 inn_quirks.append(dun_forms)
 
 mr_pages = [
-    ("PC", ["character_items", "appear", "phys", "character_background", "clothing", "personality", "mannerism"]),
-    ("Magic", ["phy_efc", "phy_ele", "phy_form", "eth_efc", "eth_ele", "eth_form", "mutations", "insanities", "omens"]),
-    ("Monster",
+    ("MR-PC", ["character_items", "appear", "phys", "character_background", "clothing", "personality", "mannerism"]),
+    ("MR-Magic", ["phy_efc", "phy_ele", "phy_form", "eth_efc", "eth_ele", "eth_form", "mutations", "insanities", "omens"]),
+    ("MR-Monster",
         [
             "arial",
             "land",
@@ -3443,7 +3443,7 @@ mr_pages = [
             "mob_person",
             "mob_weak"
             ]),
-    ("Character",
+    ("MR-Character",
         [
             "after_party",
             "appear",
@@ -3470,7 +3470,7 @@ mr_pages = [
             "underworld_job",
             "wilderness_job",
         ]),
-    ("Treasure & Equipment",
+    ("MR-Treasure & Equipment",
         [
             "book_sub",
             "magic_ingredients",
@@ -3483,7 +3483,7 @@ mr_pages = [
             "weapon_items",
             "worn_items",
         ]),
-    ("The City",
+    ("MR-The City",
         [
             "city_themes",
             "city_events",
@@ -3498,7 +3498,7 @@ mr_pages = [
             "faction_traits",
             "faction_goals"
         ]),
-    ("The Wild",
+    ("MR-The Wild",
         [
             "wild_regions",
             "wild_landmarks",
@@ -3513,7 +3513,7 @@ mr_pages = [
             "inn_nouns",
             "inn_quirks",
         ]),
-    ("The Maze",
+    ("MR-The Maze",
         [
             "dun_enter",
             "dun_forms",
