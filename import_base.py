@@ -2,8 +2,9 @@
 
 import re
 import tkinter as tk
-import util
 from tkinter import E, N, S, W, ttk
+
+import util
 
 
 class import_base(tk.Toplevel):
@@ -11,7 +12,7 @@ class import_base(tk.Toplevel):
     def __init__(self, parent, **kw_args):
         super().__init__(parent, **kw_args)
 
-        self.Title_Len = 60
+        self.Title_Len = 100
         self.filename = ""
 
         self.rowconfigure(0, weight=1)
