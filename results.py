@@ -186,7 +186,7 @@ class ResultsPanel(ListTitlePanelABC):  # pylint: disable=too-many-ancestors,too
         if self._is_safe(text): # if it is safe, it doesn't have any thing to convert inside it ...
             return text  # ... so we just return the text
         # the above if will take care of strings that don't have {} in them
-        if text.count("{") == text.count("}"): # check that we have pairs of {} # pylint: disable=R1702
+        if text.count("{") == text.count("}") and text.count("{") != 0: # check that we have pairs of {} # pylint: disable=R1702
             out = [x for x in self.table_sep_pat.split(text) if x] # filter empty strings; sep_pat filters out '}'
             #assert len(out) > 0 # due to our pattern and that we have at least one {} pair inside
             if len(out) == 1:
