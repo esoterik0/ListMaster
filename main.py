@@ -218,8 +218,19 @@ class MainPanel(ttk.Frame, PanelCom):  # pylint: disable=too-many-ancestors,too-
                 title="Load failed",
                 message="Something unexpected happened to your file\n"
                         f"Code:{e.errno} {e.strerror}\n"
+                        "You may need to reset your database"
             )
             return
+        except pickle.UnpicklingError as e:
+            messagebox.showerror(
+                title="Load failed",
+                message="Your file is mangled, we will reset the database\n"
+                "when you save this will be permanent"
+                f"{e}"
+            )
+            self.do_reset()
+            return
+
 
         self._clear_panels()
 
