@@ -25,7 +25,7 @@ class ListPanelABC(ttk.Frame):  # pylint: disable=too-many-ancestors,too-many-in
     def __init__(
         self,
         parent,
-        safe=r"\w.,|&:+()[\] -",  # we want to preserve ';{}`' for delimiter use
+        safe=r"\w.,'|&:+()[\]_ -",  # we want to preserve ';{}`' for delimiter use
         drag=False,
         **kwargs
     ):
